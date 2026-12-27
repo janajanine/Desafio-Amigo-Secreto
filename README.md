@@ -1,6 +1,9 @@
 *Desafio do Amigo Secreto.*
+<div align="center">
+<img src= "https://github.com/user-attachments/assets/5c0f1362-c230-4cb3-ad29-57200fe858f1" width="700px" />
+</div>
 
-Aplicação web para cadastrar nomes de amigos e sortear um deles de forma aleatória. 
+Site web para cadastrar nomes de amigos e sortear um deles de forma aleatória. 
 Esse desafio foi uma etapa obrigatória e importante para avançar no programa de formação ONE/ALURA. Por meio dele, pude praticar lógica de programação com JavaScript.
 
 *FUNCIONALIDADES:*
