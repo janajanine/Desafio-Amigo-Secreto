@@ -8,12 +8,16 @@ Esse desafio foi uma etapa obrigatória e importante para avançar no programa d
 
 *FUNCIONALIDADES:*
 
-> Adicionar nomes a uma lista
-> Impedir o cadastro de um nome vazio
-> Exibir os nomes adicionados na tela
-> Sortear um nome aleatório da lista
-> Avisar quando o sorteio é feito sem nenhum nome
-> Tecnologias
+> Adicionar nomes a uma lista;
+
+> Impedir o cadastro de um nome vazio;
+
+> Exibir os nomes adicionados na tela;
+
+> Sortear um nome aleatório da lista;
+
+> Avisar quando o sorteio é feito sem nenhum nome.
+
 
 *COMO EXECUTAR:*
 Clone ou baixe este repositório.
