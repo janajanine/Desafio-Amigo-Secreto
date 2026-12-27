@@ -1,34 +1,42 @@
-//O principal objetivo deste desafio é fortalecer suas habilidades em lógica de programação. Aqui você deverá desenvolver a lógica para resolver o problema.
+//O principal objetivo desse desafio é praticar as minhas habilidades em lógica de programação. Aqui você deverá desenvolver a lógica para resolver o problema.
 let amigos = [];
 
-function nomeNaTela(tag, texto) {
-  let titulos = document.querySelector(tag);
-  titulos.innerHTML = texto;
-}
-
 function adicionarAmigo() {
-  let campoSortear = document.querySelector("input").value;
-  if (campoSortear.trim() !== "") {
-    amigos.push(campoSortear);
-    console.log(`Amigo adicionado: ${campoSortear}`);
-    atualizarLista();
-    alert("O campo está vazio. Por favor, preencha novamente:");
+  const campo = document.getElementById("amigo");
+  const nome = campo.value.trim();
+
+  if (nome === "") {
+    alert("O campo está vazio. Por favor, digite um nome.");
+    return;
   }
+
+  amigos.push(nome);
+  atualizarLista();
+  document.getElementById("resultado").innerHTML = "";
+  campo.value = "";
+  campo.focus();
 }
 
 function atualizarLista() {
-  let listaAmigo = document.getElementById("listaAmigo");
-  listaAmigo.innerHTML = amigos.map((amigo) => `<li>${amigo}</li>`).join("");
+  const lista = document.getElementById("listaAmigos");
+  lista.innerHTML = "";
+
+  for (const amigo of amigos) {
+    const item = document.createElement("li");
+    item.textContent = amigo;
+    lista.appendChild(item);
+  }
 }
 
 function sortearAmigo() {
   if (amigos.length === 0) {
-    nomeNaTela("h2", "Adicione amigos antes de sortear!");
+    alert("Adicione amigos antes de sortear!");
     return;
   }
 
-  let nomeSorteado = amigos[Math.floor(Math.random() * amigos.length)];
-  let resultado = document.getElementById("resultado");
+  const nomeSorteado = amigos[Math.floor(Math.random() * amigos.length)];
 
-  resultado.innerHTML = `O seu amigo secreto é ${nomeSorteado}!`;
+  const item = document.createElement("li");
+  item.textContent = `O seu amigo secreto é ${nomeSorteado}!`;
+  document.getElementById("resultado").replaceChildren(item);
 }
