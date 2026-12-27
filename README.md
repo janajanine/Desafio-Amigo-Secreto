@@ -27,20 +27,26 @@ Clique no ícone *Adicionar* e repita para os demais.
 Clique em *Sortear* amigo para ver o resultado.
 
 *ESTRUTURA DO PROJETO*
-├── index.html
-├── style.css
-├── app.js
-├── README.md
-└── assets/
-    ├── amigo-secreto.png
-    └── icone-play.png
+
+├─ index.html
+
+├─ style.css
+
+├─ app.js
+
+├─ README.md
+
+└─ assets/
+
+    ├─ amigo-secreto.png
+    └─ icone-play.png
 
     
 *O QUE PRATIQUEI:*
-> Lógica de programação
-> HTML
-> CSS
-> JavaScript
-> Arrays e laços de repetição
-> Funções e condicionais
-> Sorteio com Math.random()
+> Lógica de programação >
+> HTML >
+> CSS >
+> JavaScript >
+> Arrays e laços de repetição >
+> Funções e condicionais >
+> Sorteio com Math.random().
